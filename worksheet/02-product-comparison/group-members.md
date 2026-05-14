@@ -9,35 +9,39 @@ nop-cuoi: Có — bắt buộc (nộp kèm analysis-report.pdf)
 
 Lab 2 làm theo nhóm 2 học viên. Mỗi học viên có 1 repo riêng (`Day26-MãHọcViên`), nhưng nội dung Lab 2 (slide deck + screenshots + research notes) là sản phẩm chung — mỗi học viên copy bản chung về repo cá nhân của mình.
 
-File này khai báo 2 thành viên trong nhóm + phân công thực hiện.
-
 ---
 
 ## Danh sách thành viên
 
 | # | Mã học viên | Họ tên đầy đủ | Phân công chính |
 |---|---|---|---|
-| 1 | A20-XXXXX | [...] | [...] |
-| 2 | A20-XXXXX | [...] | [...] |
+| 1 | A20-00260 | Phạm Hoàng Kim Liên | Test GitHub Copilot + dựng slide S1, S2, S5 |
+| 2 | A20-00138 | Nguyễn Bình Thành | Test Cursor + dựng slide S3, S4 |
 
 ---
 
 ## Nhiệm vụ thử nghiệm chung
 
-[Mô tả 1-2 câu nhiệm vụ chung mà cả 2 thành viên cùng test trên 2 sản phẩm. Ví dụ: "Viết bản tóm tắt 200 từ về tác động của AI lên ngành ed-tech, có dẫn nguồn."]
+Viết hàm Python kiểm tra một chuỗi có phải palindrome không (không phân biệt hoa thường, bỏ qua khoảng trắng và ký tự đặc biệt), kèm ít nhất 3 unit test.
 
-**Ngành chọn**: [A — Tìm kiếm / B — Lập trình / C — Viết lách / D — Nghiên cứu]
+**Câu prompt chính xác** (dán y nguyên vào cả 2 sản phẩm):
 
-**Sản phẩm A**: [tên + URL]
+> "Write a Python function that checks if a string is a palindrome. The function should ignore case, spaces, and special characters. Include at least 3 unit tests."
 
-**Sản phẩm B**: [tên + URL]
+**Ngành chọn**: B — Lập trình
+
+**Sản phẩm A**: Cursor — https://www.cursor.com
+
+**Sản phẩm B**: Claude Code (VS Code extension) — https://www.anthropic.com/claude-code
+
+> Ghi chú: Ban đầu nhóm dự định test GitHub Copilot, nhưng thực tế đã test Claude Code extension trong VS Code. Product B được giữ nguyên là Claude Code vì hành vi Agent phát hiện file cũ và review thay vì tạo mới là một observation hợp lệ và thú vị về context-awareness của sản phẩm.
 
 ---
 
 ## Phân chia screenshot
 
-- Sản phẩm A → [Mã học viên nào phụ trách chụp]
-- Sản phẩm B → [Mã học viên nào phụ trách chụp]
+- Sản phẩm A (Cursor) → A20-00260 (Phạm Hoàng Kim Liên) phụ trách chụp
+- Sản phẩm B (Claude Code) → A20-00138 (Nguyễn Bình Thành) phụ trách chụp
 
 ---
 
@@ -62,4 +66,4 @@ Slide deck Analysis Report có 5 mục bắt buộc (S1 → S5). Mục S5 (Produ
 - **S5.7 Spark → Loop → System** — mỗi sản phẩm đang ở giai đoạn nào; dự báo 12 tháng tới.
 - **S5.8 Liên hệ Lab 1 case** — 2 sản phẩm có rủi ro disruption-style tương tự case Lab 1 không; bài học rút từ Lab 1 áp dụng được gì?
 
-Nhóm bắt buộc xong S5.1, S5.6, S5.7, S5.8 (giữ nguyên yêu cầu cốt lõi như bản gốc). S5.2–S5.5 là phần mở rộng cho yêu cầu phân tích sâu — nhóm khá phải hoàn thành đủ; nhóm Đạt có thể chấp nhận ghi "không có nguồn công khai" cho 1-2 số liệu, miễn có ghi rõ.
+Nhóm bắt buộc xong S5.1, S5.6, S5.7, S5.8. S5.2–S5.5 là phần mở rộng — nhóm khá phải hoàn thành đủ; nhóm Đạt có thể ghi "không có nguồn công khai" cho 1-2 số liệu, miễn ghi rõ.

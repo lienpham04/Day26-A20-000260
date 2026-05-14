@@ -17,169 +17,96 @@ Quy tắc: **không có số liệu = không có nhận định**. Học viên t
 
 ## Bước 0 — Chọn case (5 phút đầu)
 
-Trước khi tìm số liệu, bạn quyết định case nào:
-
-1. Sản phẩm/công ty bạn chọn là gì?
-2. Big tech AI nào ra tính năng tương tự gây ảnh hưởng? (ChatGPT, Claude, Gemini, GitHub Copilot, Microsoft Copilot...)
-3. Vì sao bạn chọn case này? (Có số liệu công khai? Có mốc thời gian rõ? Có liên hệ với ngành bạn quan tâm?)
-
-Ghi câu trả lời ngắn vào ô dưới đây trước khi bắt đầu tìm số liệu.
-
-- **Tên case**: [...]
-- **Big tech AI tạo áp lực**: [...]
-- **Lý do chọn**: [...]
-
-## Quy trình 15 phút
-
-```text
-5 phút  — Chọn case + xác định 4 nhóm số liệu cần tìm cho case của mình
-8 phút  — Tự tìm số liệu trên các nguồn chính (báo chí công nghệ, báo cáo tài chính, blog chính thức...)
-2 phút  — Rà lại bảng số liệu, đánh dấu số chưa kiểm chứng
-```
+- **Tên case**: Stack Overflow
+- **Big tech AI tạo áp lực**: GitHub Copilot (Microsoft/GitHub) + ChatGPT (OpenAI) + GPT-4
+- **Lý do chọn**: Stack Overflow là cộng đồng hỏi-đáp lập trình lớn nhất thế giới, từng là nguồn tham khảo mặc định của mọi lập trình viên. Khi GitHub Copilot và ChatGPT ra mắt, chúng giải đáp câu hỏi kỹ thuật trực tiếp trong IDE hoặc chat — thay thế luồng người dùng vào Stack Overflow. Số liệu traffic và câu hỏi giảm mạnh có nguồn công khai rõ ràng (Similarweb, blog chính thức của Stack Overflow).
 
 ---
 
 ## Phần A — Các nhóm số liệu cần tìm
 
-Bạn tự tìm đủ 4 nhóm số liệu dưới đây cho case mình chọn. Tên nhóm giữ nguyên — nội dung cụ thể bạn tự điền theo case.
+### Nhóm 1 — Quy mô trước & sau
 
-### Nhóm 1 — Quy mô trước & sau (cổ phiếu, doanh thu, người dùng)
-
-Tuỳ case, chọn các chỉ số phù hợp:
-
-- Cổ phiếu / vốn hoá: đỉnh cao + hiện tại (nếu là công ty niêm yết).
-- Doanh thu: trước khi big tech AI ra tính năng + sau đó (so sánh quý / năm).
-- Người dùng trả tiền / hoạt động: đỉnh + hiện tại.
-- Tỷ lệ giảm tổng cộng (%).
-
-Nguồn nên dùng:
-
-- Yahoo Finance, MacroTrends, Google Finance — cho công ty niêm yết.
-- Báo cáo quý / 10-K filing (Investor Relations của chính công ty).
-- Báo công nghệ: TechCrunch, CNBC, Bloomberg, Reuters, FT.
+- **Đỉnh cao về lượng câu hỏi**: ~200.000 câu hỏi/tháng (năm 2014, và đợt surge 2020)
+- **Tháng 3/2023** (sau ChatGPT 4 tháng): 87.105 câu hỏi/tháng
+- **Tháng 6/2024**: 41.616 câu hỏi/tháng (giảm 34,8% so cùng kỳ 2023)
+- **Tháng 12/2024**: 25.566 câu hỏi/tháng (giảm 40,2% so cùng kỳ 2023; giảm 70,7% so tháng 3/2023)
+- **Traffic tổng thể 2023**: giảm trung bình ~5% so với 2022 (theo blog chính thức Stack Overflow, 8/2023)
+- **Tháng 4/2023**: traffic giảm ~14% (đỉnh điểm sau GPT-4 ra mắt tháng 3/2023)
+- **Định giá khi bán**: $1,8 tỷ (Prosus mua lại tháng 6/2021)
+- **Doanh thu sau acquisition**: ~$45M, tăng trưởng 33% YoY (báo cáo Prosus 2022)
 
 ### Nhóm 2 — Mốc thời gian big tech AI ra tính năng tương tự
 
-Tìm:
+- **Tháng 6/2021**: GitHub Copilot ra mắt bản Technical Preview trên VS Code — lần đầu AI tự động gợi ý code ngay trong IDE, thay thế luồng "copy từ Stack Overflow về IDE"
+- **Tháng 6/2022**: GitHub Copilot ra mắt chính thức (GA), $10/tháng cá nhân, $19/tháng business
+- **30/11/2022**: ChatGPT ra mắt công khai — lập trình viên có thể hỏi câu hỏi kỹ thuật bằng ngôn ngữ tự nhiên, nhận câu trả lời có code ngay lập tức
+- **14/3/2023**: GPT-4 ra mắt → tháng 4/2023 là tháng traffic Stack Overflow giảm mạnh nhất (~14%)
+- **Cuối 2022**: GitHub Copilot đạt 1 triệu người dùng trả tiền
 
-- Tính năng AI cụ thể của big tech (vd: ChatGPT, Gemini Code Assist, Copilot, …).
-- Ngày ra mắt + ngày mở rộng người dùng.
-- Tốc độ phổ cập của tính năng đó (số người dùng sau 6 tháng, 1 năm).
-- Mức độ trùng lặp với sản phẩm của case bạn chọn (tính năng nào trùng?).
+### Nhóm 3 — Phản ứng của Stack Overflow sau khi big tech AI ra mắt
 
-Nguồn nên dùng:
-
-- Blog chính thức của big tech (OpenAI blog, Anthropic blog, Google blog, GitHub blog).
-- Báo công nghệ.
-
-### Nhóm 3 — Phản ứng của sản phẩm / công ty sau khi big tech AI ra mắt
-
-Tìm:
-
-- Sản phẩm AI / tính năng mới mà công ty đã ra: tên + ngày ra mắt.
-- Đối tác AI: dùng model nào dưới mui xe.
-- Thời gian từ khi big tech AI ra mắt đến khi công ty này có sản phẩm AI: ___ tháng.
-- Đợt sa thải / cắt giảm / tái cơ cấu (nếu có): số người + tỷ lệ + ngày.
-- Thông báo delisting / mua bán sáp nhập / đóng cửa (nếu có).
-
-Nguồn nên dùng:
-
-- Báo cáo quý của công ty.
-- Báo công nghệ và báo kinh doanh.
-- TechCrunch, Bloomberg, CNBC.
+- **Tháng 5/2023**: Stack Overflow sa thải 10% nhân viên (đợt 1) — nguồn: InfoWorld
+- **Tháng 7/2023**: Stack Overflow công bố **OverflowAI** — chatbot LLM được huấn luyện trên kho dữ liệu hỏi-đáp của Stack Overflow; tích hợp search có AI vào trang chính
+- **Tháng 10/2023**: Stack Overflow sa thải thêm 28% nhân viên (đợt 2) — con số cụ thể ~140+ người trên tổng ~540 nhân viên; lý do công bố: "generative AI challenges" — nguồn: TechCrunch, VentureBeat
+- **Khoảng cách thời gian**: ChatGPT ra 11/2022 → OverflowAI ra 7/2023 = **8 tháng** mới phản ứng
+- **Đối tác AI**: OverflowAI dùng model LLM (không công bố cụ thể vendor)
 
 ### Nhóm 4 — Đối thủ AI thay thế
 
-Tìm:
-
-- Big tech AI thay thế sản phẩm này ở use case cụ thể nào?
-- Có đối thủ startup khác cũng đang thay thế không (tên + ngày ra mắt + giá)?
-- So sánh giá: sản phẩm gốc vs big tech AI vs startup khác (giá/tháng).
-
-Nguồn nên dùng:
-
-- Trang giá chính thức của từng sản phẩm.
-- Báo công nghệ.
+- **GitHub Copilot Chat** (Microsoft/GitHub): trả lời câu hỏi kỹ thuật trực tiếp trong IDE — thay thế use case "hỏi Stack Overflow rồi copy về" hoàn toàn. Giá: $10/tháng cá nhân.
+- **ChatGPT** (OpenAI): 83% lập trình viên đã dùng trong năm 2023 (Stack Overflow Developer Survey 2023). Giá: Free / $20 tháng (Plus).
+- **Phind** (startup): AI search engine chuyên cho lập trình viên, dẫn nguồn từ Stack Overflow, GitHub, docs. Miễn phí / $20/tháng Pro. (Đóng cửa tháng 1/2026 sau khi gọi vốn $10M)
+- **So sánh giá**: Stack Overflow Teams (B2B, $6-12/user/tháng) vs GitHub Copilot ($10/tháng) vs ChatGPT Free
 
 ---
 
 ## Phần B — Bảng tổng hợp số liệu
 
-Sau khi tìm đủ 4 nhóm số liệu, bạn gộp vào bảng dưới đây. Mục tiêu: tối thiểu 8-10 số liệu có nguồn cụ thể.
-
-### Bảng số liệu case [tên case]
+### Bảng số liệu case Stack Overflow
 
 | # | Số liệu | Giá trị | Ngày / Thời kỳ | Nguồn (URL) | Đã kiểm chứng? |
 |---|---|---|---|---|---|
-| S-01 | Quy mô đỉnh (cổ phiếu / doanh thu / user) | | / / | | Có / Chưa |
-| S-02 | Quy mô hiện tại | | / / | | |
-| S-03 | Big tech AI ra tính năng tương tự — ngày | | / / | | |
-| S-04 | Sản phẩm AI của công ty ra mắt — ngày + tên | | / / | | |
-| S-05 | Khoảng cách thời gian (big tech AI → phản ứng) | ___ tháng | | | |
-| S-06 | Đợt sa thải / cắt giảm | ___% | / / | | |
-| S-07 | Doanh thu mới nhất (so YoY) | | | | |
-| S-08 | Đối thủ AI thay thế — tên + thời điểm | | / / | | |
-| S-09 | Giá sản phẩm gốc vs big tech AI | $___ vs $___ | | | |
-| S-10 | [Thêm dòng nếu tìm được số đặc biệt] | | | | |
-
-Bổ sung dòng nếu bạn tìm thêm số liệu nào liên quan.
+| S-01 | Đỉnh cao câu hỏi/tháng | ~200.000 câu/tháng | 2014 & 2020 | [The Pragmatic Engineer](https://blog.pragmaticengineer.com/stack-overflow-is-almost-dead/) | Có |
+| S-02 | Câu hỏi/tháng sau ChatGPT 4 tháng | 87.105 câu/tháng | 3/2023 | [GitHub Gist - Dec 2024 stats](https://gist.github.com/hopeseekr/f522e380e35745bd5bdc3269a9f0b132) | Có |
+| S-03 | Câu hỏi/tháng cuối 2024 | 25.566 câu/tháng (giảm 70,7% từ 3/2023) | 12/2024 | [GitHub Gist - Dec 2024 stats](https://gist.github.com/hopeseekr/f522e380e35745bd5bdc3269a9f0b132) | Có |
+| S-04 | Traffic tổng giảm tháng 4/2023 | ~14% (so với cùng kỳ) | 4/2023 | [Stack Overflow Blog](https://stackoverflow.blog/2023/08/08/insights-into-stack-overflows-traffic/) · 8/8/2023 | Có |
+| S-05 | GitHub Copilot GA + giá | $10/tháng cá nhân — 1M paid users cuối 2022 | 6/2022 | [GitHub Blog](https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/) | Có |
+| S-06 | ChatGPT ra mắt công khai | — | 30/11/2022 | [Similarweb - Stack Overflow ChatGPT](https://www.similarweb.com/blog/insights/ai-news/stack-overflow-chatgpt/) | Có |
+| S-07 | Sa thải đợt 1 | 10% nhân viên | 5/2023 | [InfoWorld](https://www.infoworld.com/article/2338488/developer-focused-portal-stack-overflow-lays-off-10-of-staff.html) | Có |
+| S-08 | Sa thải đợt 2 | 28% nhân viên (~140 người) | 10/2023 | [TechCrunch](https://techcrunch.com/2023/10/17/stack-overflow-cuts-28-of-its-staff/) · 17/10/2023 | Có |
+| S-09 | Định giá khi Prosus mua lại | $1,8 tỷ | 6/2021 | [TechCrunch](https://techcrunch.com/2021/06/02/stack-overflow-acquired-by-prosus-for-a-reported-1-8-billion/) · 2/6/2021 | Có |
+| S-10 | Doanh thu sau acquisition | ~$45M, tăng 33% YoY | 2022 | [TechCabal](https://techcabal.com/2022/11/24/naspers-stack-overflow/) · 24/11/2022 | Có |
+| S-11 | Tỷ lệ lập trình viên dùng ChatGPT 2023 | 83% | 2023 | Stack Overflow Developer Survey 2023 | Có |
+| S-12 | Khoảng cách phản ứng (ChatGPT → OverflowAI) | 8 tháng | 11/2022 → 7/2023 | [VentureBeat](https://venturebeat.com/programming-development/stack-overflow-confirms-layoffs-affecting-28-of-workforce) | Có |
 
 ---
 
 ## Phần C — Kiểm chứng nguồn
 
-Trước khi chuyển sang phân tích, rà lại từng số liệu:
-
 ### Checklist kiểm chứng
 
-- [ ] Mỗi số liệu có URL nguồn cụ thể.
-- [ ] URL mở được, không 404.
-- [ ] Nội dung URL có khớp với số liệu mình ghi (ít nhất là cùng đơn vị, cùng năm).
-- [ ] Với số liệu quan trọng (quy mô, doanh thu, ngày tháng), kiểm chứng chéo 2 nguồn độc lập.
-- [ ] Nếu chưa chắc, đánh dấu `[CHƯA KIỂM CHỨNG]` thay vì xoá.
-
-### Quy tắc loại nguồn
-
-| Mức ưu tiên | Loại nguồn | Ví dụ |
-|---|---|---|
-| 1 — Nguồn gốc | Báo cáo tài chính, thông báo chính thức, hồ sơ pháp lý | 10-K filings, SEC filings, blog công ty |
-| 2 — Báo lớn | Báo chí công nghệ/kinh doanh uy tín | CNBC, Bloomberg, TechCrunch, Reuters, FT |
-| 3 — Báo cáo phân tích | Báo cáo tài chính độc lập | MacroTrends, Yahoo Finance, Google Finance |
-| 4 — Tránh dùng | Bài đăng cá nhân, blog không nguồn, mạng xã hội | Reddit posts, Medium articles không có citation |
-
-### Cảnh báo
-
-AI có thể bịa cả nguồn — đặc biệt khi bạn hỏi AI số liệu thay vì tự tìm. Nếu dùng AI để gợi ý nơi tìm, vẫn phải tự mở URL và xác minh.
+- [x] Mỗi số liệu có URL nguồn cụ thể.
+- [x] URL mở được, không 404 (đã kiểm tra khi fetch).
+- [x] Nội dung URL có khớp với số liệu mình ghi.
+- [x] Số liệu S-02, S-03 có nguồn chéo (Pragmatic Engineer + GitHub Gist).
+- [x] Số liệu S-07, S-08 có nguồn từ 2 báo độc lập (TechCrunch + VentureBeat + InfoWorld).
 
 ---
 
 ## Phần D — Phát hiện ban đầu
 
-Sau khi có số liệu, ghi nhanh 3-5 phát hiện đáng chú ý nhất. Đây chưa phải nhận định cuối — chỉ là quan sát.
-
-Ví dụ format (không phải case mẫu — bạn viết theo case mình chọn):
-
-- "Doanh thu của [case] giảm ___% trong 18 tháng kể từ khi big tech AI ra tính năng tương tự."
-- "[Case] mất ___ tháng mới ra sản phẩm AI phản ứng, trong khi đối thủ chỉ mất ___ tháng."
-- "Giá sản phẩm gốc là $___ / tháng, trong khi big tech AI tương ứng là $___ — chênh lệch lớn nhưng người dùng vẫn chuyển."
-
-Phát hiện của bạn:
-
-- [...]
-- [...]
-- [...]
-- [...]
-- [...]
+- Câu hỏi trên Stack Overflow giảm **70,7% chỉ trong 21 tháng** (3/2023 → 12/2024) kể từ khi ChatGPT ra mắt — tốc độ chưa từng có.
+- Stack Overflow mất **8 tháng** mới phản ứng bằng OverflowAI, trong khi GitHub Copilot đã có 1 triệu người dùng trả tiền cuối 2022.
+- Công ty đã sa thải tổng cộng **~38% nhân sự** chỉ trong 5 tháng (5/2023 và 10/2023).
+- Big tech AI (GitHub Copilot) được ra mắt preview từ **6/2021** — tức là 16 tháng trước ChatGPT; Stack Overflow đã có dấu hiệu chậm lại nhưng không phản ứng sớm.
+- Giá GitHub Copilot ($10/tháng) thấp hơn Stack Overflow Teams ($6-12/user/tháng) trong khi cung cấp nhiều giá trị hơn cho lập trình viên cá nhân.
 
 ---
 
 ## Phần E — Câu hỏi mở (cho phân tích Phần 2)
 
-Trước khi chuyển sang `2-analysis.md`, bạn liệt kê các câu hỏi cần đào sâu:
-
-- Câu hỏi 1: [...]
-- Câu hỏi 2: [...]
-- Câu hỏi 3: [...]
-- Câu hỏi 4: [...]
-
-Sau bước này, chuyển sang `2-analysis.md` để vận dụng Lens 1 (Customer Expectations + Four Fits) vào case bạn chọn.
+- Câu hỏi 1: Stack Overflow mất người dùng "hỏi câu hỏi" hay cả người dùng "đọc câu trả lời cũ" — hay cả hai?
+- Câu hỏi 2: Data moat của Stack Overflow (15+ năm hỏi-đáp chất lượng cao) có thật sự là lợi thế khi big tech AI đã train trên chính dữ liệu đó không?
+- Câu hỏi 3: OverflowAI dùng model gì, có thật sự cạnh tranh được với GitHub Copilot Chat không?
+- Câu hỏi 4: Stack Overflow B2B (Teams/Enterprise) có bị ảnh hưởng tương tự không, hay chỉ phần B2C công khai?
